@@ -27,3 +27,10 @@ Versão 5, construída sobre a versão 4. Preservados: 79 atividades e 235 subit
 A persistência entre recarregamentos foi verificada com armazenamento simulado, porque o navegador de teste bloqueou URLs `file://`. Não houve teste em um iPhone físico nem publicação pública. O algoritmo adaptativo é heurístico, não calibrado psicometricamente. As classificações de habilidades dos itens antigos usam regras textuais e associações de distribuição, enquanto as variantes novas têm metadados explícitos. As demonstrações discursivas continuam autoavaliadas. Questões que dependem da base completa de confrontos de futebol conservam as notas sobre dados faltantes. O novo simulado utiliza problemas inéditos, não os apresenta como questões oficiais.
 
 Servidor local: resposta HTTP 200 para HTML, manifesto, PDF e service worker; arquivo Python bloqueado com 404. O acesso LAN no telefone depende da rede e não foi testado fisicamente.
+
+## Alterações da versão 5.1
+
+- Teste em Chromium com viewport móvel e armazenamento simulado: 16 verificações passaram. O ambiente bloqueia navegação HTTP local e file://; o teste executou o HTML integral com `set_content` e armazenamento em memória.
+- Banco oficial como padrão: 235 subitens, sem variantes geradas; alternância de fonte, filtro específico e diagnóstico oficial verificados.
+- Pular questões inteiras não altera tentativas, desempenho ou total de respostas da sessão. A fila de puladas pode ser restaurada.
+- Os simulados oficiais são abertos por padrão no modo oficial. Simulado integrado continua disponível explicitamente.
