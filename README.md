@@ -1,39 +1,22 @@
-# ProbLab 5.1
+# ProbLab 5.2
 
-Laboratório adaptativo de Probabilidade I (SME0800), com exercícios das listas 5 e 6 e dos slides V e VI, treino por habilidades e simulados.
+Laboratório adaptativo de Probabilidade I (SME0800), com listas 5 e 6, slides V e VI, treino e simulados.
 
-## O que mudou na versão 5.1
+## Novidades
 
-- **Pular questão:** avance sem revelar a resolução, contabilizar erro ou alterar seu desempenho.
-- **Retomar puladas:** restaure as questões ignoradas na sessão.
-- **Somente questões oficiais:** ativado por padrão, exclui questões geradas e reúne os 235 subitens das quatro fontes de estudo.
-- **Filtros combináveis:** selecione a fonte, a distribuição, o assunto, a habilidade e a dificuldade.
-- **Simulados oficiais:** modo padrão quando o banco oficial está selecionado; o simulado integrado com questões geradas continua disponível como opção.
-- Respostas numéricas com três casas decimais.
+A aba Melhores reúne 28 atividades (97 subitens), selecionadas por valor pedagógico, não por previsão de prova. O filtro funciona no treino, biblioteca e simulados. Os 235 subitens oficiais têm desenvolvimento específico, com 138 novos desenvolvimentos. Os enunciados originais ficam abertos no treino; se o recorte falhar, o site tenta recarregar a imagem, usa o GitHub como alternativa e oferece links para os PDFs.
 
-## Como executar
+- Três casas decimais, fontes oficiais por padrão e possibilidade de pular sem penalização.
+- Todos os 86 PNGs e quatro PDFs estão em `assets/`.
+- Cache PWA renovado e configuração Netlify com publicação da raiz.
 
-Não é necessário instalar dependências de frontend. O projeto é estático.
+## Executar
 
-- Windows: execute `Iniciar_Windows.bat`.
-- macOS/Linux: execute `bash Iniciar_Mac_Linux.sh`.
-- Alternativa: execute `python iniciar.py` na raiz (Python 3).
+- Windows: `Iniciar_Windows.bat`.
+- macOS/Linux: `bash Iniciar_Mac_Linux.sh`.
+- Alternativa: `python iniciar.py`.
+- Netlify: conectar o repositório; `netlify.toml` publica `.` sem build.
 
-Para hospedar no Netlify, conecte este repositório e publique a raiz do projeto (diretório `.`), sem comando de build.
+Veja [LEIA-ME.md](LEIA-ME.md) e [VERIFICACAO.md](VERIFICACAO.md).
 
-## Estrutura
-
-| Caminho | Conteúdo |
-| --- | --- |
-| `index.html` | Aplicação principal |
-| `src_v5/` | Módulos e estilos da interface |
-| `assets/` | Materiais de referência e imagens dos exercícios |
-| `manifest.webmanifest` e `sw.js` | Recursos PWA |
-| [LEIA-ME.md](LEIA-ME.md) | Manual detalhado |
-| [VERIFICACAO.md](VERIFICACAO.md) | Registro de validações |
-
-## Validação
-
-O pacote 5.1 registra 16 verificações automatizadas de comportamento. Consulte o relatório de verificação para conhecer o escopo e as limitações dos testes.
-
-Projeto de estudo pessoal; não é uma plataforma oficial da USP.
+Projeto de estudo pessoal; não é plataforma oficial da USP.

@@ -34,3 +34,11 @@ Servidor local: resposta HTTP 200 para HTML, manifesto, PDF e service worker; ar
 - Banco oficial como padrão: 235 subitens, sem variantes geradas; alternância de fonte, filtro específico e diagnóstico oficial verificados.
 - Pular questões inteiras não altera tentativas, desempenho ou total de respostas da sessão. A fila de puladas pode ser restaurada.
 - Os simulados oficiais são abertos por padrão no modo oficial. Simulado integrado continua disponível explicitamente.
+
+
+## Versão 5.2
+
+- Cobertura: 235/235 subitens oficiais com passos específicos; 138 novos desenvolvimentos, 97 existentes.
+- Seleção: 28 atividades e 97 subitens.
+- Árvore de origem: 86 recortes PNG referenciados sem caminhos ausentes; quatro PDFs. Os PNGs locais foram abertos e conferidos quanto às dimensões.
+- A implementação local foi verificada com Chromium usando HTML carregado diretamente, armazenamento simulado e rotas de teste: navegação, filtro de treino oficial prioritário, resolução, imagem, filtro da biblioteca e simulado prioritário. A publicação foi conferida pela árvore do GitHub; o site de produção não foi testado.
