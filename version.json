@@ -1,0 +1,10 @@
+{
+  "name": "ProbLab",
+  "version": "5.2",
+  "release": "5.2-deploy-fix",
+  "features": [
+    "detailed-solutions",
+    "priority-questions",
+    "source-images"
+  ]
+}
