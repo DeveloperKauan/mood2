@@ -1,3 +1,13 @@
+# ProbLab 6.5 — atualização de estudo
+
+No treino, use **F** para lembrar a fórmula e **H** para revelar uma dica. O formulário no cabeçalho pesquisa propriedades por assunto. Nenhuma dica mostra o valor final. As dicas usadas são salvas sem penalizar o desempenho.
+
+Os seis novos simulados são autorais, com modelos inspirados nas três provas, cada um com resolução e resultados numéricos. Consulte a aba Simulados e selecione Criar simulado para praticar uma combinação de 1 a 10 questões. Use Treinar com dicas para resolver um caderno sem restrições de prova.
+
+Abra `index.html` após extrair o ZIP. Veja o README para a compilação opcional do Liquid Glass original.
+
+---
+
 # ProbLab 6 — revisão integral SME0800
 
 ## Como abrir

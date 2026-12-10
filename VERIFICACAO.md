@@ -34,3 +34,11 @@ Servidor local: resposta HTTP 200 para HTML, manifesto, PDF e service worker; ar
 - Banco oficial como padrão: 235 subitens, sem variantes geradas; alternância de fonte, filtro específico e diagnóstico oficial verificados.
 - Pular questões inteiras não altera tentativas, desempenho ou total de respostas da sessão. A fila de puladas pode ser restaurada.
 - Os simulados oficiais são abertos por padrão no modo oficial. Simulado integrado continua disponível explicitamente.
+
+
+## 6.5
+
+- 232 IDs distintos; 232 cartões de dicas; 148 fórmulas distintas convertidas em MathML.
+- 6 simulados novos, 26 blocos, 101 campos numéricos calculados; 10 pontos por caderno (11 com bônus nos dois de distribuições, máximo 10).
+- Fluxos de treino, dicas, filtros, correção, simulados e biblioteca passaram no Chromium, com armazenamento simulado. Layout verificado em 1440, 1024 e 390 px.
+- A validação não incluiu compilação dos componentes originais Liquid Glass ou execução real do deploy/PWA.

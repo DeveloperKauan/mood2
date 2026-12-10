@@ -1,6 +1,11 @@
 {
   "name": "ProbLab",
-  "version": "6.4",
-  "release": "6.4-public",
-  "activities": 206
+  "version": "6.5",
+  "features": [
+    "study-hints",
+    "desktop-workbench",
+    "mock-exams",
+    "animated-select",
+    "correct-answer-sweep"
+  ]
 }

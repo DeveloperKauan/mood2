@@ -206,3 +206,36 @@
 - VI · Observação · p.34 · Normal · página PDF 35
 - VI · Questão para refletir · pp.35–37 · Normal · página PDF 38,41,43 · NOTA: O slide dá 0,6896 no intervalo de um desvio-padrão (p.24); o valor correto é 0,683 a três casas.
 - VI · Pesquisar · p.45 · Dados e modelagem · página PDF 51 · NOTA: Atividade aberta de pesquisa. Não há resposta única nos PDFs; confira sua bibliografia.
+
+## Adição 6.5 — questões inéditas
+
+| ID | Simulado | Questão | Campos numéricos |
+|---|---|---|---:|
+| M1-1 | Simulado 4 · Fundamentos A | Questão 1 · Axiomas e independência | 2 |
+| M1-2 | Simulado 4 · Fundamentos A | Questão 2 · Probabilidade total e diagnóstico | 3 |
+| M1-3 | Simulado 4 · Fundamentos A | Questão 3 · Distribuição de duas retiradas | 8 |
+| M1-4 | Simulado 4 · Fundamentos A | Questão 4 · Densidade por trechos | 3 |
+| M1-5 | Simulado 4 · Fundamentos A | Questão 5 · Transformação não monótona | 3 |
+| M2-1 | Simulado 5 · Fundamentos B | Questão 1 · Axiomas e independência | 2 |
+| M2-2 | Simulado 5 · Fundamentos B | Questão 2 · Probabilidade total e diagnóstico | 3 |
+| M2-3 | Simulado 5 · Fundamentos B | Questão 3 · Distribuição de duas retiradas | 5 |
+| M2-4 | Simulado 5 · Fundamentos B | Questão 4 · Densidade por trechos | 3 |
+| M2-5 | Simulado 5 · Fundamentos B | Questão 5 · Transformação não monótona | 3 |
+| M3-1 | Simulado 6 · Vetores e momentos A | Questão 1 · Saltos da FDA e variabilidade | 7 |
+| M3-2 | Simulado 6 · Vetores e momentos A | Questão 2 · Conjunta e combinações lineares | 10 |
+| M3-3 | Simulado 6 · Vetores e momentos A | Questão 3 · Da condicional à conjunta e FGM | 4 |
+| M4-1 | Simulado 7 · Vetores e momentos B | Questão 1 · Saltos da FDA e variabilidade | 7 |
+| M4-2 | Simulado 7 · Vetores e momentos B | Questão 2 · Conjunta e combinações lineares | 10 |
+| M4-3 | Simulado 7 · Vetores e momentos B | Questão 3 · Da condicional à conjunta e FGM | 4 |
+| M5-1 | Simulado 8 · Distribuições A | Questão 1 · Tempo de espera e sucessos | 2 |
+| M5-2 | Simulado 8 · Distribuições A | Questão 2 · Poisson e inspeção de lotes | 3 |
+| M5-3 | Simulado 8 · Distribuições A | Questão 3 · Sobrevivência e composição de modelos | 4 |
+| M5-4 | Simulado 8 · Distribuições A | Questão 4 · Normal, erro e limite de alerta | 2 |
+| M5-B | Simulado 8 · Distribuições A | Questão B · Bônus · Poisson e tempo até chegada | 1 |
+| M6-1 | Simulado 9 · Distribuições B | Questão 1 · Tempo de espera e sucessos | 2 |
+| M6-2 | Simulado 9 · Distribuições B | Questão 2 · Poisson e inspeção de lotes | 3 |
+| M6-3 | Simulado 9 · Distribuições B | Questão 3 · Sobrevivência e composição de modelos | 4 |
+| M6-4 | Simulado 9 · Distribuições B | Questão 4 · Normal, erro e limite de alerta | 2 |
+| M6-B | Simulado 9 · Distribuições B | Questão B · Bônus · Poisson e tempo até chegada | 1 |
+
+Total atualizado: 232 atividades.

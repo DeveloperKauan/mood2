@@ -1,15 +1,17 @@
 [build]
+  command = "bash glass-build/build.sh || echo 'Liquid Glass build unavailable; using offline-compatible motion'"
   publish = "."
-  command = "echo ProbLab static site"
-[[headers]]
-  for = "/"
-  [headers.values]
-    Cache-Control = "no-cache, must-revalidate"
+[build.environment]
+  NODE_VERSION = "22"
 [[headers]]
   for = "/index.html"
   [headers.values]
     Cache-Control = "no-cache, must-revalidate"
 [[headers]]
   for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+[[headers]]
+  for = "/version.json"
   [headers.values]
     Cache-Control = "no-cache, no-store, must-revalidate"

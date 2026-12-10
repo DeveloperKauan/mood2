@@ -1,5 +1,4 @@
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/utilities.css" layer(utilities);
 @source "./";
-#glassRouteMount { overflow-x:auto; padding:4px 0 7px; }
-#glassRouteMount [role=radio] { min-height:44px; }
+.real-select-host{width:100%;min-width:0}.real-select-host .prob-real-select{width:100%;gap:0}.real-select-host [data-glass-host]{height:39px;min-height:39px;max-width:100%;font-size:12px;text-align:left}.real-select-host [data-glass-host]>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.real-select-host .prob-real-select>label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}

@@ -1,12 +1,12 @@
 {
-  "name": "ProbLab 6.4 - Probabilidade I",
+  "name": "ProbLab 6.5 - Probabilidade I",
   "short_name": "ProbLab",
   "lang": "pt-BR",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#eff2f4",
-  "theme_color": "#16313e",
+  "background_color": "#f7f7f5",
+  "theme_color": "#f7f7f5",
   "icons": [
     {
       "src": "icon-192.png",

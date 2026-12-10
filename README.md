@@ -1,3 +1,31 @@
+# ProbLab 6.5
+
+Ambiente pessoal de estudo de Probabilidade I (SME0800), com foco em desktop e compatibilidade móvel. Não é um sistema oficial da USP.
+
+## Novidades
+
+- 232 atividades: 206 preservadas + 26 questões novas em seis simulados, com 101 resultados numéricos calculados e resolução por etapas.
+- Nove simulados prontos, incluindo os três do Raio-X, separados das três provas reais. Criador de simulados de 1 a 10 questões, com filtros combináveis.
+- Dicas em três níveis: caminho, fórmula/propriedade e montagem da conta. Pressione **F** para consultar diretamente as fórmulas ou **H** para abrir as dicas. O uso de dicas é registrado no progresso, sem penalidade. Formulário pesquisável por 23 assuntos, com 148 expressões em MathML. Dicas e formulário ficam indisponíveis na tentativa de prova.
+- Área de trabalho em duas colunas, com fonte, assunto, distribuição, habilidade, dificuldade estimada, situação, tipo, busca e estratégia. Os filtros são classificações heurísticas dos enunciados (não uma classificação oficial).
+- Feedback de acerto com Sweep somente após todos os resultados corretos, ou confirmação discursiva; filtros com menu animado. A edição offline usa uma camada independente, inspirada nas animações. A compilação opcional utiliza os componentes originais Liquid Glass, sem alterá-los.
+
+## Executar
+
+Extraia o ZIP e abra `index.html` ou execute `ABRIR.bat`. O modo estático funciona sem internet, npm ou Netlify. O progresso é salvo neste navegador; exporte um backup antes de trocar de pasta, navegador ou endereço.
+
+### Liquid Glass original (opcional)
+
+Com Node.js 22, conexão à internet e npm, execute `glass-build/BUILD_WINDOWS.bat` no Windows ou `bash glass-build/build.sh` no macOS/Linux. O instalador obtém os arquivos upstream em uma revisão fixada, verifica os hashes Git e compila o adaptador. A configuração Netlify também tenta essa compilação; se falhar, o site estático continua utilizável com os efeitos de fallback. O motor original depende de WebGL e View Transitions para Sweep. A compilação não pôde ser validada no ambiente de criação, por falta de acesso ao npm. A camada offline foi testada.
+
+## Validação
+
+Testes de interface em Chromium com armazenamento simulado: carregamento dos 232 itens, dicas progressivas, consulta por assunto, registro de dicas, filtros combinados, seleção por menu animado, correção numérica e animação exclusiva de acerto, acesso a resoluções, nove simulados, modo prova sem dicas, criador personalizado, biblioteca e layout em 1440/1024/390 px. A configuração PWA e o deploy externo não foram testados nesta sessão.
+
+Questões das fotos com leitura ambígua permanecem sinalizadas. A correção automática valida números, não demonstrações. Os novos simulados são autorais, não avaliações oficiais.
+
+## Histórico anterior
+
 # ProbLab 6.4 — interface e movimento
 
 Edição de estudo pessoal de Probabilidade I (SME0800, USP, 2026.2). Mantém o banco de 206 atividades, as 57 resoluções ampliadas, a notação matemática pré-renderizada e todos os materiais do ProbLab 6.2. Não é uma plataforma oficial da USP.
@@ -35,12 +63,8 @@ Referência: https://liquidglass.onemorethink.dev/llms.txt e https://github.com/
 
 ## Validação da edição
 
-Foram testados 21 casos numéricos e o fluxo principal com Chromium em 390 px e 1280 px: correção sem gabarito, tentativa de novo, checklist, conclusão, pular, consulta de provas, simulação da urna, retomada de rascunho de prova, entrega, filtros e ausência de overflow na tela de celular. O HTML/CSS/JS foi carregado em memória, porque a sessão bloqueou navegação direta por HTTP e file://. Instalação em iPhone/Android, service worker em produção e build Liquid Glass ainda não foram validados. Esta edição mantém as limitações de validação acima.
+Foram testados 21 casos numéricos e o fluxo principal com Chromium em 390 px e 1280 px: correção sem gabarito, tentativa de novo, checklist, conclusão, pular, consulta de provas, simulação da urna, retomada de rascunho de prova, entrega, filtros e ausência de overflow na tela de celular. O HTML/CSS/JS foi carregado em memória, porque a sessão bloqueou navegação direta por HTTP e file://. Instalação em iPhone/Android, service worker em produção e build Liquid Glass ainda não foram validados. Nenhuma publicação remota foi realizada nesta edição.
 
 ### Testes adicionais da versão 6.4
 
 Chromium com HTML/CSS/JS carregados em memória e armazenamento simulado, em 1440, 390 e 320 px: seleção, toque/clique, arrasto com ponteiro e gesto de toque em Chromium emulado, lente dentro da área do controle, navegação em provas, filtros, feedback numérico, aviso de questão pulada, preferência de movimento e largura da página. Não houve erros JavaScript nesses fluxos. O PWA real e Safari/iPhone não foram testados. O banco, as resoluções, o algoritmo de correção e os materiais são os mesmos da versão 6.3.
-
-## Publicação estática
-
-O catálogo LaTeX está dividido em 4 módulos para facilitar a publicação; os dados são os mesmos do pacote 6.4. Os recortes das provas não incluem os cabeçalhos com identificação pessoal nem metadados EXIF. As fotos originais não são distribuídas.
