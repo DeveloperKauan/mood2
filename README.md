@@ -1,22 +1,46 @@
-# ProbLab 5.2
+# ProbLab 6.4 — interface e movimento
 
-Laboratório adaptativo de Probabilidade I (SME0800), com listas 5 e 6, slides V e VI, treino e simulados.
+Edição de estudo pessoal de Probabilidade I (SME0800, USP, 2026.2). Mantém o banco de 206 atividades, as 57 resoluções ampliadas, a notação matemática pré-renderizada e todos os materiais do ProbLab 6.2. Não é uma plataforma oficial da USP.
 
-## Novidades
+## Abrir no computador (sem instalação)
 
-A aba Melhores reúne 28 atividades (97 subitens), selecionadas por valor pedagógico, não por previsão de prova. O filtro funciona no treino, biblioteca e simulados. Os 235 subitens oficiais têm desenvolvimento específico, com 138 novos desenvolvimentos. Os enunciados originais ficam abertos no treino; se o recorte falhar, o site tenta recarregar a imagem, usa o GitHub como alternativa e oferece links para os PDFs.
+Extraia todo o ZIP e abra `index.html` (ou `ABRIR.bat` no Windows). Não é necessário Git, npm, Python, conta ou acesso à internet. Mantenha os arquivos e subpastas juntos.
 
-- Três casas decimais, fontes oficiais por padrão e possibilidade de pular sem penalização.
-- Todos os 86 PNGs e quatro PDFs estão em `assets/`.
-- Cache PWA renovado e configuração Netlify com publicação da raiz.
+## Usar como app no celular
 
-## Executar
+1. Hospede esta pasta como site estático HTTPS, com `index.html` na raiz. Se usar Netlify, a configuração está em `netlify.toml` e o diretório publicado é `.`. **O ZIP contém materiais de estudo e fotos das avaliações; verifique as permissões antes de escolher uma hospedagem pública.** Para manter o material pessoal, use uma hospedagem HTTPS com acesso controlado.
+2. No Android/Chrome, abra o site e use Instalar aplicativo / Adicionar à tela inicial no menu. No iPhone/Safari, use Compartilhar → Adicionar à Tela de Início. O nome e os ícones do app vêm do manifesto.
+3. Abra Materiais e clique em Preparar materiais offline enquanto conectado. O app informa quantos arquivos foram guardados e eventuais falhas. O service worker prepara o núcleo do aplicativo primeiro e os PDFs/imagens quando solicitado. O navegador pode remover o cache se faltar espaço; exporte seu progresso periodicamente.
 
-- Windows: `Iniciar_Windows.bat`.
-- macOS/Linux: `bash Iniciar_Mac_Linux.sh`.
-- Alternativa: `python iniciar.py`.
-- Netlify: conectar o repositório; `netlify.toml` publica `.` sem build.
+O progresso continua no armazenamento local com a mesma chave da versão 6.2. Em outro dispositivo/origem, use Exportar progresso e Importar progresso. A sincronização automática entre aparelhos não está implementada. O modo local de arquivo funciona sem service worker; o modo PWA exige HTTPS ou localhost.
 
-Veja [LEIA-ME.md](LEIA-ME.md) e [VERIFICACAO.md](VERIFICACAO.md).
+## Correção
 
-Projeto de estudo pessoal; não é plataforma oficial da USP.
+- Primeira etapa: Conferir respostas, sem revelar o valor esperado; correto, incorreto, em branco e formato inválido são estados diferentes.
+- Segunda etapa: ajuste a resposta e confira de novo, ou abra o desenvolvimento completo em LaTeX.
+- São aceitos decimais com vírgula ou ponto, frações e notação científica. Comparam-se os valores arredondados a três casas decimais; o app lembra quando a forma final não está no padrão exigido na prova. Use os valores numéricos nas unidades pedidas pelo enunciado, sem acrescentar o símbolo % ao campo.
+- Checklist específico para cada um dos 14 blocos das provas e orientações por etapa nas questões dos slides. Nenhuma demonstração discursiva recebe uma nota automática. Para concluir uma atividade, a verificação numérica (quando existente) e o checklist de justificativas precisam estar completos; consultar antes de conferir gera uma atividade para revisão, não uma aprovação automática.
+- A nota dos simulados continua sendo uma estimativa manual, separada das verificações numéricas. As questões reconstruídas/ilegíveis continuam sinalizadas.
+- A aba Provas continua permitindo consultar soluções sem alterar tentativas de prova em andamento.
+
+## Laboratórios visuais
+
+Monty Hall, densidade triangular condicionada, urna da soma de duas retiradas (P1-Q3) e comparação de fiscais (P3-Q2b). Os modelos mostram probabilidades teóricas e simulação ou regiões de integração. Para a bancada isométrica, usamos funções de projeção do kit Anatomy (MIT, commit `1482e8469b0a9e0d8cc18ea2740a01423d29ae80`), com geometria e controles próprios. Referência: https://github.com/wheresryan22/anatomy. Não executamos a auditoria geométrica completa do kit.
+
+## Interface e movimento — versão 6.4
+
+A mesma aplicação funciona no computador e no celular. Os controles de navegação, rotas de treino e índices de prova usam uma lente animada por molas, com expansão durante o deslocamento e ao manter pressionado. Arraste até outra opção e solte para selecionar. Há brilho de confirmação nos botões principais, transições de página, revelação de cartões, abertura de resoluções, preenchimento do indicador de correção, checkboxes e avisos de pular/retomar. As superfícies de leitura permanecem opacas para preservar contraste. Em Materiais, a configuração Animações e interações permite reduzir o movimento, e o aplicativo respeita a preferência do sistema.
+
+Referência: https://liquidglass.onemorethink.dev/llms.txt e https://github.com/bilalgursen/liquid-glass (commit `bd3f6213581817b8f376e4183882c1b5e5683b1c`). A versão distribuída usa uma implementação própria CSS/JS inspirada no movimento da lente e do Sweep, sem WebGL nem React. Não é o motor óptico original nem uma reprodução de todas as animações. O componente GlassTabs original e os arquivos de preparação de build continuam em `glass-build/` para referência; não são carregados pela interface padrão. O ambiente não tem acesso ao npm para compilar o motor oficial.
+
+## Validação da edição
+
+Foram testados 21 casos numéricos e o fluxo principal com Chromium em 390 px e 1280 px: correção sem gabarito, tentativa de novo, checklist, conclusão, pular, consulta de provas, simulação da urna, retomada de rascunho de prova, entrega, filtros e ausência de overflow na tela de celular. O HTML/CSS/JS foi carregado em memória, porque a sessão bloqueou navegação direta por HTTP e file://. Instalação em iPhone/Android, service worker em produção e build Liquid Glass ainda não foram validados. Esta edição mantém as limitações de validação acima.
+
+### Testes adicionais da versão 6.4
+
+Chromium com HTML/CSS/JS carregados em memória e armazenamento simulado, em 1440, 390 e 320 px: seleção, toque/clique, arrasto com ponteiro e gesto de toque em Chromium emulado, lente dentro da área do controle, navegação em provas, filtros, feedback numérico, aviso de questão pulada, preferência de movimento e largura da página. Não houve erros JavaScript nesses fluxos. O PWA real e Safari/iPhone não foram testados. O banco, as resoluções, o algoritmo de correção e os materiais são os mesmos da versão 6.3.
+
+## Publicação estática
+
+O catálogo LaTeX está dividido em 4 módulos para facilitar a publicação; os dados são os mesmos do pacote 6.4. Os recortes das provas não incluem os cabeçalhos com identificação pessoal nem metadados EXIF. As fotos originais não são distribuídas.

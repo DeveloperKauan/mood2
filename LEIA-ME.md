@@ -1,4 +1,4 @@
-# ProbLab 5.2 — SME 0800 | Probabilidade I
+# ProbLab 5.1 — SME 0800 | Probabilidade I
 
 Aplicação local e privada, sem login, APIs, serviços externos ou custos de execução. Os quatro PDFs fornecidos estão em `assets/`. O pacote web carrega inicialmente apenas o HTML (cerca de 326 kB); as imagens dos enunciados são carregadas quando abertas.
 
@@ -45,8 +45,3 @@ Material de estudo não oficial criado a partir de `SME0800_Lista5.pdf`, `SME080
 - `assets/`: recortes dos enunciados e PDFs originais.
 - `iniciar.py`, `Iniciar_Windows.bat`, `Iniciar_Mac_Linux.sh`: servidor HTTP local com lista explícita de arquivos permitidos.
 - `manifest.webmanifest`, `sw.js`, ícones: instalação/cache em contexto seguro quando suportado.
-
-
-## Versão 5.2
-
-A aba Melhores reúne 28 atividades (97 subitens), selecionadas por valor pedagógico, não por previsão de prova. O filtro funciona no treino, biblioteca e simulados. Os 235 subitens oficiais têm desenvolvimento específico, com 138 novos desenvolvimentos. Os enunciados originais ficam abertos no treino; se o recorte falhar, o site tenta recarregar a imagem, usa o GitHub como alternativa e oferece links para os PDFs.
