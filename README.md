@@ -1,3 +1,10 @@
+# ProbLab 6.6 — enunciados e relevância histórica
+
+- Enunciado original no treino, listas, consulta, prova ativa, correção e prévia de simulados. Imagens ampliáveis; PDFs vinculados à página de referência. Os simulados S1–S3 abrem a página 5 do Raio-X. Questões inéditas exibem o próprio enunciado completo.
+- P3-Q1 e P3-Q2a não aparecem nas fotos; são reconstruções explícitas, não originais. P3-Q2b é parcial.
+- Análise de 14 blocos de três provas (31 pontos, incluindo bônus). Habilidades sobrepostas não somam 31; blocos de leitura incerta recebem meio peso. A classificação é pedagógica e histórica, não uma previsão.
+- Mantém 232 atividades, 9 simulados, 57 resoluções ampliadas e progresso local. Os novos filtros de incidência podem ser combinados com os demais.
+
 # ProbLab 6.5
 
 Ambiente pessoal de estudo de Probabilidade I (SME0800), com foco em desktop e compatibilidade móvel. Não é um sistema oficial da USP.

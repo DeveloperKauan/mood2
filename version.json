@@ -1,11 +1,14 @@
 {
   "name": "ProbLab",
-  "version": "6.5",
+  "version": "6.6",
   "features": [
     "study-hints",
     "desktop-workbench",
     "mock-exams",
     "animated-select",
-    "correct-answer-sweep"
+    "correct-answer-sweep",
+    "original-source-viewer",
+    "exam-evidence-priority",
+    "history-filters"
   ]
 }
